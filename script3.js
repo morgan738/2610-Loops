@@ -36,7 +36,7 @@ function startGameFor(timesToPlay) {
 //if no play again --> stop
 
 function playAgain() {
-  let answer = confirm("Would you like to play again?");
+  const answer = confirm("Would you like to play again?");
   console.log(answer);
   return answer;
 }
@@ -58,7 +58,7 @@ function startGameWhile() {
 //or run startgamewhile for endless
 
 function checkWhileVer() {
-  let answer = confirm("Would you like to play endlessly?");
+  const answer = confirm("Would you like to play endlessly?");
   return answer;
 }
 
